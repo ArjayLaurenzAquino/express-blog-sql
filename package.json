@@ -1,0 +1,16 @@
+{
+  "name": "expresse-blog-routing",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Arjay Laurenz Aquino",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "watch": "node --watch index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.20.0"
+  }
+}
